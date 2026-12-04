@@ -1456,9 +1456,9 @@ __metadata:
   linkType: hard
 
 "@tootallnate/once@npm:2":
-  version: 2.0.0
-  resolution: "@tootallnate/once@npm:2.0.0"
-  checksum: d9f7f2130a0a2e1ea50f3bc90b83a8b99c913bbb80d7a1706f7f4730292ef299d18443c3b57a42dfb17c6559c9085e13f751b1b6c969bcff7bee3eeaf9da4dec
+  version: 2.0.1
+  resolution: "@tootallnate/once@npm:2.0.1"
+  checksum: 666ce20307c95537f49bdaf21f80c80e0e0f26686b907c38edda76f418d409fa67e0f0ac45a8be6d6179c1666dae48c1d63f768f1e1b063d0436b452fbe0db86
   languageName: node
   linkType: hard
 
@@ -1901,14 +1901,14 @@ __metadata:
   linkType: hard
 
 "ajv@npm:^6.10.0, ajv@npm:^6.12.3, ajv@npm:^6.12.4, ajv@npm:^6.12.6":
-  version: 6.12.6
-  resolution: "ajv@npm:6.12.6"
+  version: 6.15.0
+  resolution: "ajv@npm:6.15.0"
   dependencies:
     fast-deep-equal: "npm:^3.1.1"
     fast-json-stable-stringify: "npm:^2.0.0"
     json-schema-traverse: "npm:^0.4.1"
     uri-js: "npm:^4.2.2"
-  checksum: c8b4c5eb679d58b3b145c914cb328b49622ead05aecd2c8da490809d542d0796d558602a7988745214eff2a7642dcca784f909414cb746d7235a97a3f89fecee
+  checksum: 20519bd5154b1125ac545f628fa0ea149a935ddb54370df001eb341fd9fb6a50a4b92f278a6adf487f0230073eff0220d2cffaa98162e2d3660b5b00efa5a4ea
   languageName: node
   linkType: hard
 
@@ -3786,19 +3786,19 @@ __metadata:
   linkType: hard
 
 "flatted@npm:^3.1.0":
-  version: 3.2.7
-  resolution: "flatted@npm:3.2.7"
-  checksum: d57a559a56f8743f48067b992e70f222921bec6656de4617ee60dab5e531c2aeba67ace287965b759cca80fa0d3f0c7ffc39341ccc9bc874594f4b73c0fea48c
+  version: 3.5.1
+  resolution: "flatted@npm:3.5.1"
+  checksum: 1feb4d256d7490cd68fdc51d9d116d8410a16d8f25c4825520c240e67bcb98fb026f21ab5903d2d50d18214110802f77fb05ce05b76d477a18e0e0f627bebf66
   languageName: node
   linkType: hard
 
 "follow-redirects@npm:^1.12.1":
-  version: 1.15.2
-  resolution: "follow-redirects@npm:1.15.2"
+  version: 1.16.3
+  resolution: "follow-redirects@npm:1.16.3"
   peerDependenciesMeta:
     debug:
       optional: true
-  checksum: 930171f8b81bf00e9368df4b17f3b835934762d51192632af53a51a8a608d5510a1ffbc6da5761dce9996cdbd750740490ca844320e5ff11cdaf2329a5a69647
+  checksum: f475c98adba24955b842f18418e29ae42fdd115dbbd221bcb182cbac927c083e25fefef87f631dfa10f95610e106496d0dba7ca50627c88530809ea945b796f0
   languageName: node
   linkType: hard
 
@@ -4686,9 +4686,9 @@ __metadata:
   linkType: hard
 
 "immutable@npm:^4.0.0-rc.12":
-  version: 4.3.0
-  resolution: "immutable@npm:4.3.0"
-  checksum: 4fcd15a9b7d623e99cbb992f66ea1171218c1c0b2711dbe54a07588d1236c3fc768e47d75313799e9c6b4073bca70e973d57aba8b5c890bc6b22515b0da67e45
+  version: 4.3.9
+  resolution: "immutable@npm:4.3.9"
+  checksum: f96a57565617a86128796631c8f8b940c6b71dd4d19fae2ad9d734498ea418233aca2f6d81811f62a624b1e2634db630f9e29e6808d44e420795b07911a092a8
   languageName: node
   linkType: hard
 
